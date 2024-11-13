@@ -1,0 +1,58 @@
+.about-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.candle-le-image {
+  width: 25rem;
+  height: 40rem;
+  border-radius: 10px;
+  box-shadow: 10px 5px 5px rgb(138, 138, 138);
+}
+
+.about-content {
+  max-width: 800px;
+  padding: 1rem;
+  text-align: center;
+  color: #555;
+}
+
+.about-title {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.about-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.feature {
+  width: 45%;
+  background: #f9f9f9;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.feature h3 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 0.5rem;
+}
+
+.about-usage {
+  margin: 0.1rem 0;
+}
+
+.about-disclaimer {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #777;
+  margin: 1.5rem 0;
+}

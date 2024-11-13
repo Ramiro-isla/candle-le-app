@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&family=Dancing+Script:wght@400..700&display=swap");
+
+.HomePage-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  min-height: 75vh;
+  text-align: center;
+  font-family: "Dancing Script", cursive;
+  font-weight: lighter;
+  font-size: 2rem;
+  background-image: url("../../assets/img/fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 40px;
+  border-radius: 5px;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 80%;
+  max-width: 250px; /* Sets maximum width for smaller screens */
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 2.5rem;
+  color: #333;
+  margin-top: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero {
+    font-size: 1.5rem; /* Adjusts text size for tablets */
+    padding: 20px;
+  }
+
+  .logo {
+    width: 90%;
+    max-width: 200px; /* Smaller logo for tablets */
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    font-size: 1.2rem; /* Adjusts text size for small screens */
+    padding: 15px;
+  }
+
+  .logo {
+    width: 100%;
+    max-width: 180px; /* Smaller logo for mobile */
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
