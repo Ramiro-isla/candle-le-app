@@ -1,6 +1,10 @@
-
 .header-container {
+  top: 0;
   width: 100%;
+  z-index: 1000;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: fixed;
 }
 
 ul {
@@ -14,20 +18,23 @@ ul {
   box-shadow: 0 2px 6px 2px rgba(0, 0, 0, 0.1);
 }
 
+.logo-header {
+  width: 10rem;
+}
 li {
   width: auto;
-  padding: 0 1rem; 
+  padding: 0 1rem;
 }
 
-a {
-  color: rgb(124, 124, 124);
+.header-link {
+  color: rgb(128, 128, 128);
   font-size: 1.5rem;
   font-weight: 500;
   text-decoration: none;
   transition: color 0.3s, letter-spacing 0.3s;
 }
 
-a:hover {
-  color: rgb(67, 67, 67);
+.header-link:hover {
+  color: rgb(35, 35, 35);
   letter-spacing: 0.5px;
 }

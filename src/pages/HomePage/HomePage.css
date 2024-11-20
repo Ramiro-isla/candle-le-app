@@ -4,25 +4,29 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  height: 100vh;
+  margin-top: 6rem;
 }
-
+.hero-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 88vh;
+}
 .hero {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: 80%;
-  min-height: 75vh;
   text-align: center;
   font-family: "Dancing Script", cursive;
   font-weight: lighter;
-  font-size: 2rem;
   background-image: url("../../assets/img/fondo.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding: 40px;
+  height: 75vh;
+  width: 80%;
+  font-size: 2rem;
   border-radius: 5px;
   margin: 0 auto;
 }

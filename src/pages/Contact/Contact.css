@@ -1,79 +1,77 @@
-/* src/components/Contact/Contact.css */
-
 .contact-section {
-    text-align: center;
-    padding: 2rem;
-    background-color: #ffffff;
-  }
-  
-  .contact-container {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 1rem;
-    color: #555;
-  }
-  
-  .contact-title {
-    font-size: 2.5rem;
-    color: #333;
-    margin-bottom: 1rem;
-  }
-  
-  .contact-description {
-    font-size: 1.2rem;
-    margin-bottom: 2rem;
-  }
-  
+  text-align: center;
+  background-color: #ffffff;
+  margin-top: 6rem;
+}
+
+.contact-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  color: #555;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.contact-description {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.contact-method {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  height: 11rem;
+  width: 80%;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.contact-method:hover {
+  transform: translateY(-5px);
+}
+
+.contact-method h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.contact-method p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.contact-link {
+  color: #b08d57;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (min-width: 600px) {
   .contact-methods {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    align-items: center;
+    flex-direction: row;
+    justify-content: center;
   }
-  
+
   .contact-method {
-    background: #f9f9f9;
-    padding: 1.5rem;
-    border-radius: 8px;
-    width: 80%;
-    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s;
+    width: 45%;
   }
-  
-  .contact-method:hover {
-    transform: translateY(-5px);
-  }
-  
-  .contact-method h3 {
-    font-size: 1.5rem;
-    color: #333;
-    margin-bottom: 0.5rem;
-  }
-  
-  .contact-method p {
-    font-size: 1rem;
-    color: #555;
-  }
-  
-  .contact-method a {
-    color: #b08d57;
-    text-decoration: none;
-    font-weight: bold;
-  }
-  
-  .contact-method a:hover {
-    text-decoration: underline;
-  }
-  
-  /* Responsive Design */
-  @media (min-width: 600px) {
-    .contact-methods {
-      flex-direction: row;
-      justify-content: center;
-    }
-  
-    .contact-method {
-      width: 45%;
-    }
-  }
-  
+}

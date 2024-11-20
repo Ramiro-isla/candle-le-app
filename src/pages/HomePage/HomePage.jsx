@@ -7,13 +7,14 @@ const HomePage = () => {
   return (
     <section className="HomePage-container">
       <HeaderComponent />
-      <div className="hero">
-        <img src={logo} className="logo" alt="logo icon" />
-        <h1>Luz que inspira</h1>
+      <div className="hero-container">
+        <div className="hero">
+          <img src={logo} className="logo" alt="logo icon" />
+          <h1>Luz que inspira</h1>
+        </div>
       </div>
     </section>
   );
 };
 
 export default HomePage;
-
