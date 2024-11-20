@@ -4,6 +4,13 @@ import productsData from "../../data/products";
 import "./Product.css";
 
 const Products = () => {
+  const handleWhatsAppClick = (product) => {
+    const phone = "+34695298247";
+    const message = `Hola, estoy interesado en el producto: ${product.name}.`;
+    const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+    window.open(url, "_blank");
+  };
+
   return (
     <section className="products-section">
       <HeaderComponent />
@@ -27,6 +34,12 @@ const Products = () => {
                 Medidas: {product.dimensions}
               </p>
               <p className="product-price">Precio: {product.price}</p>
+              <button
+                className="whatsapp-button"
+                onClick={() => handleWhatsAppClick(product)}
+              >
+                Contactar por WhatsApp
+              </button>
             </div>
           </div>
         ))}
