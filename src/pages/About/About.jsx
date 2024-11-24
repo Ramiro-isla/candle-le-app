@@ -5,8 +5,7 @@ import "./About.css";
 
 const About = () => {
   return (
-    <section className="about-section">
-      <HeaderComponent />
+    <section id="about-section">
       <div className="about-container">
         <img
           className="candle-le-image"
@@ -48,8 +47,8 @@ const About = () => {
             </div>
           </div>
 
-          <h2>Guía de Uso</h2>
           <div className="about-usage">
+            <h2>Guía de Uso</h2>
             <p>
               Coloca la vela en una superficie estable y resistente al calor
               para una experiencia segura y prolongada.
@@ -59,13 +58,13 @@ const About = () => {
               niños, y mascotas.
             </p>
             <p>Relájate, enciende una vela y deja que su luz te inspire.</p>
-          </div>
 
-          <p className="about-disclaimer">
-            **Nota**: Cada vela es única y artesanal. Al ser hechas con cera
-            ecológica pueden presentar ligeras variaciones de textura, lo cual
-            no afecta su calidad.
-          </p>
+            <p className="about-disclaimer">
+              **Nota**: Cada vela es única y artesanal. Al ser hechas con cera
+              ecológica pueden presentar ligeras variaciones de textura, lo cual
+              no afecta su calidad.
+            </p>
+          </div>
         </div>
       </div>
     </section>

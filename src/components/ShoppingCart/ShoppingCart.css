@@ -1,0 +1,25 @@
+.cart-items {
+  margin: 20px 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.order-button {
+  background-color: #25d366;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.order-button:disabled {
+  background-color: #ccc;
+}
+
+.product-card {
+  margin: 20px;
+}

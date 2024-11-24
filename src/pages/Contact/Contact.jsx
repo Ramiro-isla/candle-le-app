@@ -7,8 +7,7 @@ const Contact = () => {
   const phoneNumber = "+34695298247";
 
   return (
-    <section className="contact-section">
-      <HeaderComponent />
+    <section id="contact-section">
       <div className="contact-container">
         <h1 className="contact-title">Contáctanos</h1>
         <p className="contact-description">

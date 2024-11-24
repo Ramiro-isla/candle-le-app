@@ -1,13 +1,13 @@
-.contact-section {
+#contact-section {
+  display: flex;
+  justify-content: center;
   text-align: center;
-  background-color: #ffffff;
-  margin-top: 6rem;
+  height: 88vh;
 }
 
 .contact-container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 1rem;
+  max-width: 70rem;
+  padding: 2rem;
   color: #555;
 }
 
@@ -19,7 +19,7 @@
 
 .contact-description {
   font-size: 1.2rem;
-  margin-bottom: 2rem;
+  margin-bottom: 3rem;
 }
 
 .contact-methods {
@@ -30,8 +30,11 @@
 }
 
 .contact-method {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   background: #f9f9f9;
-  padding: 1.5rem;
+  padding: 1rem;
   border-radius: 8px;
   height: 11rem;
   width: 80%;
@@ -64,7 +67,6 @@
   text-decoration: underline;
 }
 
-/* Responsive Design */
 @media (min-width: 600px) {
   .contact-methods {
     flex-direction: row;

@@ -12,8 +12,7 @@ const Products = () => {
   };
 
   return (
-    <section className="products-section">
-      <HeaderComponent />
+    <section id="products-section">
       <h1 className="products-title">Nuestros Productos</h1>
       <p className="products-description">
         Explora nuestra colección de velas artesanales, cuidadosamente
@@ -34,12 +33,12 @@ const Products = () => {
                 Medidas: {product.dimensions}
               </p>
               <p className="product-price">Precio: {product.price}</p>
-              <button
+              {/* <button
                 className="whatsapp-button"
                 onClick={() => handleWhatsAppClick(product)}
               >
                 Contactar por WhatsApp
-              </button>
+              </button> */}
             </div>
           </div>
         ))}

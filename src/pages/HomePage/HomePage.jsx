@@ -5,8 +5,7 @@ import "./HomePage.css";
 
 const HomePage = () => {
   return (
-    <section className="HomePage-container">
-      <HeaderComponent />
+    <section id="HomePage-section">
       <div className="hero-container">
         <div className="hero">
           <img src={logo} className="logo" alt="logo icon" />
