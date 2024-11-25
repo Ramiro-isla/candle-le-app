@@ -1,19 +1,13 @@
 import React, { useState } from "react";
 import { Link } from "react-scroll";
-import { useLocation } from "react-router-dom";
 import CandleLeLogo from "../../assets/img/Candle-le - 1.JPG";
 import "./HeaderComponent.css";
 
 const HeaderComponent = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const location = useLocation();
 
   const toggleMenu = () => {
     setMenuOpen(!menuOpen);
-  };
-
-  const getLinkClass = (path) => {
-    return location.pathname === path ? "navLink active" : "navLink";
   };
 
   return (
@@ -26,6 +20,7 @@ const HeaderComponent = () => {
           spy={true}
           offset={-120}
           activeClass="active-link"
+          className="header-link"
         >
           <img
             className="logo-header"
@@ -36,39 +31,39 @@ const HeaderComponent = () => {
         <ul>
           <li>
             <Link
-              className="header-link"
               to="about-section"
               smooth={true}
               duration={500}
               spy={true}
               offset={-100}
               activeClass="active-link"
+              className="header-link"
             >
               Nuestras Velas
             </Link>
           </li>
           <li>
             <Link
-              className="header-link"
               to="products-section"
               smooth={true}
               duration={500}
               spy={true}
               offset={-120}
               activeClass="active-link"
+              className="header-link"
             >
               Productos
             </Link>
           </li>
           <li>
             <Link
-              className="header-link"
               to="contact-section"
               smooth={true}
               duration={500}
               spy={true}
-              offset={-100}
+              offset={-120}
               activeClass="active-link"
+              className="header-link"
             >
               Contacto
             </Link>
@@ -76,15 +71,15 @@ const HeaderComponent = () => {
         </ul>
       </nav>
 
-      {/* Menú hamburguesa para móvil */}
       <nav className="hamburger-nav">
         <Link
           to="HomePage-section"
           smooth={true}
           duration={500}
           spy={true}
-          offset={-120}
+          offset={-100}
           activeClass="active-link"
+          className="header-link"
         >
           <img
             className="logo-header"
@@ -104,8 +99,12 @@ const HeaderComponent = () => {
           <ul className={`menu-links ${menuOpen ? "open" : ""}`}>
             <li>
               <Link
-                to="#about-section"
-                className={getLinkClass("#about-section")}
+                to="about-section"
+                smooth={true}
+                duration={500}
+                spy={true}
+                offset={-100}
+                className="header-link"
                 onClick={toggleMenu}
               >
                 Nuestras Velas
@@ -113,8 +112,12 @@ const HeaderComponent = () => {
             </li>
             <li>
               <Link
-                to="#products-section"
-                className={getLinkClass("#products-section")}
+                to="products-section"
+                smooth={true}
+                duration={500}
+                spy={true}
+                offset={-100}
+                className="header-link"
                 onClick={toggleMenu}
               >
                 Productos
@@ -122,8 +125,12 @@ const HeaderComponent = () => {
             </li>
             <li>
               <Link
-                to="#contact-section"
-                className={getLinkClass("#contact-section")}
+                to="contact-section"
+                smooth={true}
+                duration={500}
+                spy={true}
+                offset={-100}
+                className="header-link"
                 onClick={toggleMenu}
               >
                 Contacto
