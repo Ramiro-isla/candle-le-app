@@ -105,7 +105,7 @@ export default [
     id: 13,
     name: "Arcoíris",
     dimensions: "11,5 cm x 6 cm",
-    price: "8€",
+    price: "6€",
     image: arcoiris,
   },
   {
@@ -119,7 +119,7 @@ export default [
     id: 15,
     name: "Vela mujer flores en el pelo",
     dimensions: "9 cm x 7 cm",
-    price: "3,5€",
+    price: "5€",
     image: velaMujer,
   },
   {
