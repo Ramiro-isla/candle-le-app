@@ -16,6 +16,10 @@ import velaMujer from "../assets/proudcts-images/vela-mujer-flores-pelo.jpeg";
 import copoNieve from "../assets/proudcts-images/copo-de-nieve.jpeg";
 import arbolMini from "../assets/proudcts-images/arbol-mini.jpeg";
 import arbolCapas from "../assets/proudcts-images/arbol-capas.jpeg";
+import packsVelas from "../assets/proudcts-images/packs-velas.jpeg";
+import arcoirisCombinado from "../assets/proudcts-images/arcoiris-combinado.jpeg";
+import luxePequeña from "../assets/proudcts-images/luxe-pequeña.jpeg";
+
 export default [
   {
     id: 1,
@@ -142,5 +146,25 @@ export default [
     dimensions: "8,5 cm x 6 cm",
     price: "4€",
     image: arbolCapas,
+  },
+  {
+    id: 19,
+    name: "Pack de Velas",
+    price: "20€",
+    image: packsVelas,
+  },
+  {
+    id: 20,
+    name: "Arcoíris Combinado",
+    dimensions: "11,5 cm x 6 cm",
+    price: "8€",
+    image: arcoirisCombinado,
+  },
+  {
+    id: 21,
+    name: "Luxe Pequeña",
+    dimensions: "5,5 cm x 6 cm",
+    price: "3€",
+    image: luxePequeña,
   },
 ];

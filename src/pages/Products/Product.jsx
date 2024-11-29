@@ -29,9 +29,11 @@ const Products = () => {
             />
             <div className="product-info">
               <h3 className="product-name">{product.name}</h3>
-              <p className="product-dimensions">
-                Medidas: {product.dimensions}
-              </p>
+              {product.dimensions && (
+                <p className="product-dimensions">
+                  Medidas: {product.dimensions}
+                </p>
+              )}
               <p className="product-price">Precio: {product.price}</p>
               {/* <button
                 className="whatsapp-button"
