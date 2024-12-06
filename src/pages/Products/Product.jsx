@@ -43,31 +43,6 @@ const Products = () => {
         elaboradas para brindar calidez y fragancia a tu hogar.
       </p>
 
-      {/* Tarjeta informativa */}
-      <div className="info-card">
-        <h2 className="info-title">🎨 ¡Personaliza tu Producto!</h2>
-        <p className="info-text">
-          Nuestros productos pueden realizarse en los colores que desees,
-          incluso combinaciones únicas que reflejen tu estilo. ¡Deja volar tu
-          creatividad y hazlo tuyo!
-        </p>
-      </div>
-
-      {/* Carrusel de imágenes */}
-      <div className="carousel-container">
-        <Slider {...sliderSettings}>
-          {carouselImages.map((image, index) => (
-            <div key={index}>
-              <img
-                src={image}
-                alt={`Producto ${index + 1}`}
-                className="carousel-image"
-              />
-            </div>
-          ))}
-        </Slider>
-      </div>
-
       {/* Productos */}
       <div className="products-container">
         {productsData.map((product) => (
@@ -94,6 +69,27 @@ const Products = () => {
             </div>
           </div>
         ))}
+      </div>
+      <div className="info-card">
+        <h2 className="info-title">🎨 ¡Personaliza tu Producto!</h2>
+        <p className="info-text">
+          Nuestros productos pueden realizarse en los colores que desees,
+          incluso combinaciones únicas que reflejen tu estilo. ¡Deja volar tu
+          creatividad y hazlo tuyo!
+        </p>
+      </div>
+      <div className="carousel-container">
+        <Slider {...sliderSettings}>
+          {carouselImages.map((image, index) => (
+            <div key={index}>
+              <img
+                src={image}
+                alt={`Producto ${index + 1}`}
+                className="carousel-image"
+              />
+            </div>
+          ))}
+        </Slider>
       </div>
     </section>
   );
