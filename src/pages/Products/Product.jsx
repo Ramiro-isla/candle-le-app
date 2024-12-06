@@ -1,6 +1,12 @@
 import React from "react";
-import HeaderComponent from "../../components/HeaderComponent/HeaderComponent";
+import Slider from "react-slick";
 import productsData from "../../data/products";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import ArcoirisCombinado from "../../assets/carrousel/arcoiris-combinado.jpeg";
+import ArcoirisRojoBlanco from "../../assets/carrousel/arcoiris-rojo-blanco.jpeg";
+import MoritaRojoBlanco from "../../assets/carrousel/morita-rojo-blanco.jpeg";
+import ProductosCombinados from "../../assets/carrousel/productos-combinados.jpeg";
 import "./Product.css";
 
 const Products = () => {
@@ -11,6 +17,24 @@ const Products = () => {
     window.open(url, "_blank");
   };
 
+  const carouselImages = [
+    ArcoirisCombinado,
+    MoritaRojoBlanco,
+    ArcoirisRojoBlanco,
+    ProductosCombinados,
+  ];
+
+  const sliderSettings = {
+    dots: true,
+    infinite: true,
+    speed: 1000,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 3000,
+    arrows: false,
+  };
+
   return (
     <section id="products-section">
       <h1 className="products-title">Nuestros Productos</h1>
@@ -19,6 +43,32 @@ const Products = () => {
         elaboradas para brindar calidez y fragancia a tu hogar.
       </p>
 
+      {/* Tarjeta informativa */}
+      <div className="info-card">
+        <h2 className="info-title">🎨 ¡Personaliza tu Producto!</h2>
+        <p className="info-text">
+          Nuestros productos pueden realizarse en los colores que desees,
+          incluso combinaciones únicas que reflejen tu estilo. ¡Deja volar tu
+          creatividad y hazlo tuyo!
+        </p>
+      </div>
+
+      {/* Carrusel de imágenes */}
+      <div className="carousel-container">
+        <Slider {...sliderSettings}>
+          {carouselImages.map((image, index) => (
+            <div key={index}>
+              <img
+                src={image}
+                alt={`Producto ${index + 1}`}
+                className="carousel-image"
+              />
+            </div>
+          ))}
+        </Slider>
+      </div>
+
+      {/* Productos */}
       <div className="products-container">
         {productsData.map((product) => (
           <div key={product.id} className="product-card">
@@ -35,12 +85,12 @@ const Products = () => {
                 </p>
               )}
               <p className="product-price">Precio: {product.price}</p>
-              {/* <button
+              <button
                 className="whatsapp-button"
                 onClick={() => handleWhatsAppClick(product)}
               >
                 Contactar por WhatsApp
-              </button> */}
+              </button>
             </div>
           </div>
         ))}

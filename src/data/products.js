@@ -17,7 +17,6 @@ import copoNieve from "../assets/proudcts-images/copo-de-nieve.jpeg";
 import arbolMini from "../assets/proudcts-images/arbol-mini.jpeg";
 import arbolCapas from "../assets/proudcts-images/arbol-capas.jpeg";
 import packsVelas from "../assets/proudcts-images/packs-velas.jpeg";
-import arcoirisCombinado from "../assets/proudcts-images/arcoiris-combinado.jpeg";
 import luxePequeña from "../assets/proudcts-images/luxe-pequeña.jpeg";
 import MuchoLove from "../assets/proudcts-images/mucho-love.jpeg";
 import ArcoirisM from "../assets/proudcts-images/arcoíris-m.jpeg";
