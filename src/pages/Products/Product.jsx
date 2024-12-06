@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Slider from "react-slick";
 import productsData from "../../data/products";
 import "slick-carousel/slick/slick.css";
@@ -10,11 +10,17 @@ import ProductosCombinados from "../../assets/carrousel/productos-combinados.jpe
 import "./Product.css";
 
 const Products = () => {
-  const handleWhatsAppClick = (product) => {
-    const phone = "+34695298247";
-    const message = `Hola, estoy interesado en el producto: ${product.name}.`;
-    const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-    window.open(url, "_blank");
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [selectedImage, setSelectedImage] = useState(null);
+
+  const openModal = (image) => {
+    setSelectedImage(image);
+    setIsModalOpen(true);
+  };
+
+  const closeModal = () => {
+    setSelectedImage(null);
+    setIsModalOpen(false);
   };
 
   const carouselImages = [
@@ -34,7 +40,12 @@ const Products = () => {
     autoplaySpeed: 3000,
     arrows: false,
   };
-
+  const handleWhatsAppClick = (product) => {
+    const phone = "+34695298247";
+    const message = `Hola, estoy interesado en el producto: ${product.name}.`;
+    const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+    window.open(url, "_blank");
+  };
   return (
     <section id="products-section">
       <h1 className="products-title">Nuestros Productos</h1>
@@ -43,7 +54,31 @@ const Products = () => {
         elaboradas para brindar calidez y fragancia a tu hogar.
       </p>
 
-      {/* Productos */}
+      {/* Modal */}
+      {isModalOpen && (
+        <div className="modal-overlay" onClick={closeModal}>
+          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
+            <img
+              src={selectedImage}
+              alt="Vista ampliada"
+              className="modal-image"
+            />
+          </div>
+        </div>
+      )}
+      <div className="carousel-container">
+        <Slider {...sliderSettings}>
+          {carouselImages.map((image, index) => (
+            <div key={index} onClick={() => openModal(image)}>
+              <img
+                src={image}
+                alt={`Producto ${index + 1}`}
+                className="carousel-image"
+              />
+            </div>
+          ))}
+        </Slider>
+      </div>
       <div className="products-container">
         {productsData.map((product) => (
           <div key={product.id} className="product-card">
@@ -51,6 +86,7 @@ const Products = () => {
               src={product.image}
               alt={product.name}
               className="product-image"
+              onClick={() => openModal(product.image)}
             />
             <div className="product-info">
               <h3 className="product-name">{product.name}</h3>
