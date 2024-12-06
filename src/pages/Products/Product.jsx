@@ -85,12 +85,12 @@ const Products = () => {
                 </p>
               )}
               <p className="product-price">Precio: {product.price}</p>
-              <button
+              {/* <button
                 className="whatsapp-button"
                 onClick={() => handleWhatsAppClick(product)}
               >
                 Contactar por WhatsApp
-              </button>
+              </button> */}
             </div>
           </div>
         ))}
