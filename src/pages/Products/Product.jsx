@@ -66,19 +66,6 @@ const Products = () => {
           </div>
         </div>
       )}
-      <div className="carousel-container">
-        <Slider {...sliderSettings}>
-          {carouselImages.map((image, index) => (
-            <div key={index} onClick={() => openModal(image)}>
-              <img
-                src={image}
-                alt={`Producto ${index + 1}`}
-                className="carousel-image"
-              />
-            </div>
-          ))}
-        </Slider>
-      </div>
       <div className="products-container">
         {productsData.map((product) => (
           <div key={product.id} className="product-card">
