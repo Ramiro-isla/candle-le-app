@@ -220,7 +220,6 @@ export default [
   {
     id: 28,
     name: "Packs de Velas",
-    // dimensions: "6 cm x 3 cm",
     price: "20€",
     image: packsVelas,
   },
