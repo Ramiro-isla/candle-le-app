@@ -1,5 +1,4 @@
 import React from "react";
-import HeaderComponent from "../../components/HeaderComponent/HeaderComponent";
 import "./Contact.css";
 
 const Contact = () => {

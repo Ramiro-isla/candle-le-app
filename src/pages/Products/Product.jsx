@@ -29,7 +29,7 @@ const Products = () => {
     MoritaRojoBlanco,
     ArcoirisRojoBlanco,
     ProductosCombinados,
-    ProductosCombinados2
+    ProductosCombinados2,
   ];
 
   const sliderSettings = {
