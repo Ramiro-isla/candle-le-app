@@ -256,7 +256,7 @@ export default [
     id: 32,
     name: "Bolas merry Xmas",
     dimensions: "6,5 cm x 5,8 cm",
-    // price: "3€",
+    price: "4€",
     image: bolasMerryXmas,
   },
   {
