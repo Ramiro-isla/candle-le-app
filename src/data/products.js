@@ -1,31 +1,39 @@
-import reno from "../assets/proudcts-images/reno.jpeg";
-import regalo from "../assets/proudcts-images/regalo.jpeg";
-import copoNieveMini from "../assets/proudcts-images/copo-de-nieve-mini.jpeg";
-import muñecoNieve from "../assets/proudcts-images/muñeco-de-nieve.jpeg";
-import botaNavidad from "../assets/proudcts-images/bota-de-navidad.jpeg";
-import arbolPino from "../assets/proudcts-images/arbol-pino.jpeg";
-import papaNoel from "../assets/proudcts-images/papa-noel.jpeg";
-import canastaVela from "../assets/proudcts-images/canasta-de-vela.jpeg";
-import cuboEsferas from "../assets/proudcts-images/cubo-de-esferas.jpeg";
-import arbolEspiral from "../assets/proudcts-images/arbol-espiral.jpeg";
-import piramide from "../assets/proudcts-images/piramide.jpeg";
-import luxe from "../assets/proudcts-images/luxe.jpeg";
-import arcoiris from "../assets/proudcts-images/arcoiris.jpeg";
-import velaCandelabro from "../assets/proudcts-images/vela-candelabro.jpeg";
-import velaMujer from "../assets/proudcts-images/vela-mujer-flores-pelo.jpeg";
-import copoNieve from "../assets/proudcts-images/copo-de-nieve.jpeg";
-import arbolMini from "../assets/proudcts-images/arbol-mini.jpeg";
-import arbolCapas from "../assets/proudcts-images/arbol-capas.jpeg";
-import packsVelas from "../assets/proudcts-images/packs-velas.jpeg";
-import luxePequeña from "../assets/proudcts-images/luxe-pequeña.jpeg";
-import MuchoLove from "../assets/proudcts-images/mucho-love.jpeg";
-import ArcoirisM from "../assets/proudcts-images/arcoíris-m.jpeg";
-import OsitoTito from "../assets/proudcts-images/osito-tito.jpeg";
-import Morita from "../assets/proudcts-images/morita.jpeg";
-import Margarita from "../assets/proudcts-images/margarita.jpeg";
-import MujerOjosVendados from "../assets/proudcts-images/mujer-ojos-vendados.jpeg";
-import Rosa from "../assets/proudcts-images/rosa.jpeg";
-import LuxeS from "../assets/proudcts-images/luxe-s.jpeg";
+import reno from "../assets/products-images/reno.jpeg";
+import regalo from "../assets/products-images/regalo.jpeg";
+import copoNieveMini from "../assets/products-images/copo-de-nieve-mini.jpeg";
+import muñecoNieve from "../assets/products-images/muñeco-de-nieve.jpeg";
+import botaNavidad from "../assets/products-images/bota-de-navidad.jpeg";
+import arbolPino from "../assets/products-images/arbol-pino.jpeg";
+import papaNoel from "../assets/products-images/papa-noel.jpeg";
+import canastaVela from "../assets/products-images/canasta-de-vela.jpeg";
+import cuboEsferas from "../assets/products-images/cubo-de-esferas.jpeg";
+import arbolEspiral from "../assets/products-images/arbol-espiral.jpeg";
+import piramide from "../assets/products-images/piramide.jpeg";
+import luxe from "../assets/products-images/luxe.jpeg";
+import arcoiris from "../assets/products-images/arcoiris.jpeg";
+import velaCandelabro from "../assets/products-images/vela-candelabro.jpeg";
+import velaMujer from "../assets/products-images/vela-mujer-flores-pelo.jpeg";
+import copoNieve from "../assets/products-images/copo-de-nieve.jpeg";
+import arbolMini from "../assets/products-images/arbol-mini.jpeg";
+import arbolCapas from "../assets/products-images/arbol-capas.jpeg";
+import packsVelas from "../assets/products-images/packs-velas.jpeg";
+import luxePequeña from "../assets/products-images/luxe-pequeña.jpeg";
+import MuchoLove from "../assets/products-images/mucho-love.jpeg";
+import ArcoirisM from "../assets/products-images/arcoíris-m.jpeg";
+import OsitoTito from "../assets/products-images/osito-tito.jpeg";
+import Morita from "../assets/products-images/morita.jpeg";
+import Margaritas from "../assets/products-images/margaritas.jpg";
+import MujerOjosVendados from "../assets/products-images/mujer-ojos-vendados.jpeg";
+import Rosa from "../assets/products-images/rosa.jpg";
+import LuxeS from "../assets/products-images/luxe-s.jpeg";
+import burbujas from "../assets/products-images/Burbujas.JPG";
+import casaNavidadArbol from "../assets/products-images/casa-navidad-arbol.jpg";
+import casaNavideñaBastones from "../assets/products-images/casa-navideña-bastones.jpg";
+import bolasMerryXmas from "../assets/products-images/bolas-merry-Xmas.jpg";
+import arbolLazo from "../assets/products-images/arbol-lazo.jpg";
+import florLoto from "../assets/products-images/flor-de-loto.jpg";
+import pensadores from "../assets/products-images/pensadores.jpg";
+import corazon from "../assets/products-images/corazon.jpg";
 
 export default [
   {
@@ -87,7 +95,7 @@ export default [
   {
     id: 9,
     name: "Rosa",
-    // dimensions: "3 cm x 3 cm",
+    dimensions: "7 cm x 3 cm",
     price: "5€",
     image: Rosa,
   },
@@ -136,7 +144,7 @@ export default [
   {
     id: 16,
     name: "Mujer ojos vendados",
-    // dimensions: "3 cm x 3 cm",
+    dimensions: "9,1 cm x 7,1 cm",
     price: "5€",
     image: MujerOjosVendados,
   },
@@ -166,7 +174,7 @@ export default [
     name: "Margarita",
     // dimensions: "3 cm x 3 cm",
     price: "2€",
-    image: Margarita,
+    image: Margaritas,
   },
   {
     id: 21,
@@ -222,5 +230,61 @@ export default [
     name: "Packs de Velas",
     price: "20€",
     image: packsVelas,
+  },
+  {
+    id: 29,
+    name: "Burbujas",
+    dimensions: "4,5 cm x 16,5 cm",
+    price: "3€",
+    image: burbujas,
+  },
+  {
+    id: 30,
+    name: "casa navidad árbol",
+    dimensions: "8 cm x 5,5 cm",
+    price: "3€",
+    image: casaNavidadArbol,
+  },
+  {
+    id: 30,
+    name: "casa navideña bastones",
+    dimensions: "8 cm x 5,5 cm",
+    price: "3€",
+    image: casaNavideñaBastones,
+  },
+  {
+    id: 31,
+    name: "Bolas merry Xmas",
+    dimensions: "6,5 cm x 5,8 cm",
+    // price: "3€",
+    image: bolasMerryXmas,
+  },
+  {
+    id: 32,
+    name: "Árbol lazo",
+    dimensions: "7,1 cm x 11,8 cm",
+    price: "6€",
+    image: arbolLazo,
+  },
+  {
+    id: 33,
+    name: "Flor de loto",
+    dimensions: "6 cm x 6 cm",
+    price: "4€",
+    image: florLoto,
+  },
+  {
+    id: 33,
+    name: "Pensadores Pack",
+    // dimensions: "6 cm x 6 cm",
+    price: "5€",
+    image: pensadores,
+  },
+  {
+    id: 34,
+    name: "Corazón",
+    // dimensions: "6 cm x 6 cm",
+    price: "3€",
+    image: corazon,
   },
 ];
