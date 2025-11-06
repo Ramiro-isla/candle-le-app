@@ -56,7 +56,6 @@ const Products = () => {
         elaboradas para brindar calidez y fragancia a tu hogar.
       </p>
 
-      {/* Modal */}
       {isModalOpen && (
         <div className="modal-overlay" onClick={closeModal}>
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>

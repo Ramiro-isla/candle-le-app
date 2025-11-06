@@ -32,7 +32,6 @@ const Origen = () => {
         auténtico.
       </p>
 
-      {/* Modal */}
       {isModalOpen && (
         <div className="modal-overlay" onClick={closeModal}>
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>
