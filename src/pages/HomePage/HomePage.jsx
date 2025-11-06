@@ -1,6 +1,5 @@
 import React from "react";
 import logo from "../../assets/img/Candle-le - 1.JPG";
-import HeaderComponent from "../../components/HeaderComponent/HeaderComponent";
 import "./HomePage.css";
 
 const HomePage = () => {

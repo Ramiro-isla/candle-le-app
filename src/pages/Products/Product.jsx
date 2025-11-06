@@ -7,6 +7,7 @@ import ArcoirisCombinado from "../../assets/carrousel/arcoiris-combinado.jpeg";
 import ArcoirisRojoBlanco from "../../assets/carrousel/arcoiris-rojo-blanco.jpeg";
 import MoritaRojoBlanco from "../../assets/carrousel/morita-rojo-blanco.jpeg";
 import ProductosCombinados from "../../assets/carrousel/productos-combinados.jpeg";
+import ProductosCombinados2 from "../../assets/carrousel/productos-combinados-2.jpg";
 import "./Product.css";
 
 const Products = () => {
@@ -28,6 +29,7 @@ const Products = () => {
     MoritaRojoBlanco,
     ArcoirisRojoBlanco,
     ProductosCombinados,
+    ProductosCombinados2,
   ];
 
   const sliderSettings = {
