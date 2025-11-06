@@ -57,7 +57,7 @@ const Origen = () => {
               <h3 className="product-name">{product.name}</h3>
               {product.dimensions && (
                 <p className="product-dimensions">
-                  Medidas: {product.dimensions}
+                  Peso: {product.dimensions}
                 </p>
               )}
               <p className="product-price">Precio: {product.price}</p>

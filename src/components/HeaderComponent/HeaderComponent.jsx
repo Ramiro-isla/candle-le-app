@@ -44,19 +44,6 @@ const HeaderComponent = () => {
           </li>
           <li>
             <Link
-              to="products-section"
-              smooth={true}
-              duration={500}
-              spy={true}
-              offset={-120}
-              activeClass="active-link"
-              className="header-link"
-            >
-              Productos
-            </Link>
-          </li>
-          <li>
-            <Link
               to="origen-section"
               smooth={true}
               duration={500}
@@ -66,6 +53,19 @@ const HeaderComponent = () => {
               className="header-link"
             >
               Origen
+            </Link>
+          </li>
+          <li>
+            <Link
+              to="products-section"
+              smooth={true}
+              duration={500}
+              spy={true}
+              offset={-120}
+              activeClass="active-link"
+              className="header-link"
+            >
+              Productos
             </Link>
           </li>
           <li>
