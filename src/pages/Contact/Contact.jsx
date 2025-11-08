@@ -56,6 +56,24 @@ const Contact = () => {
             </p>
           </div>
         </div>
+        <div className="contact-usage">
+          <h2>Guía de Uso</h2>
+          <p>
+            Coloca la vela en una superficie estable y resistente al calor para
+            una experiencia segura y prolongada.
+          </p>
+          <p>
+            Evita encenderla en superficies inflamables y mantenla alejada de
+            niños, y mascotas.
+          </p>
+          <p>Relájate, enciende una vela y deja que su luz te inspire.</p>
+
+          <p className="contact-disclaimer">
+            **Nota**: Cada vela es única y artesanal. Al ser hechas con cera
+            ecológica pueden presentar ligeras variaciones de textura, lo cual
+            no afecta su calidad.
+          </p>
+        </div>
       </div>
     </section>
   );

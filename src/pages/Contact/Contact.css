@@ -3,7 +3,7 @@
   justify-content: center;
   text-align: center;
   min-height: 88vh;
-  padding: 2rem 0; 
+  padding: 2rem 0;
 }
 
 .contact-container {
@@ -67,7 +67,16 @@
 .contact-link:hover {
   text-decoration: underline;
 }
+.contact-usage {
+  width: 90%;
+  margin-top: 5rem;
+}
 
+.contact-disclaimer {
+  font-style: italic;
+  color: #777;
+  margin: 1.5rem 0;
+}
 @media (min-width: 600px) {
   .contact-methods {
     flex-direction: row;

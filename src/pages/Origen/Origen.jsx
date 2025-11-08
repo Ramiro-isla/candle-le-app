@@ -55,9 +55,7 @@ const Origen = () => {
             <div className="product-info">
               <h3 className="product-name">{product.name}</h3>
               {product.dimensions && (
-                <p className="product-dimensions">
-                  Peso: {product.dimensions}
-                </p>
+                <p className="product-dimensions">Peso: {product.dimensions}</p>
               )}
               <p className="product-price">Precio: {product.price}</p>
               {/* <button
@@ -69,6 +67,49 @@ const Origen = () => {
             </div>
           </div>
         ))}
+      </div>
+      <div className="info-card">
+        <h2 className="info-title">
+          Elige tu aroma, combina tu frasco y crea tu estilo único.
+        </h2>
+
+        <p className="info-subtitle">
+          Fragancias seleccionadas para despertar emociones y transformar
+          cualquier espacio.
+        </p>
+
+        <div className="aroma-grid">
+          <div className="aroma-item">
+            <h4>Mazapán</h4>
+            <p>dulce y envolvente</p>
+          </div>
+
+          <div className="aroma-item">
+            <h4>Pudding de Navidad</h4>
+            <p>especiado y festivo</p>
+          </div>
+
+          <div className="aroma-item">
+            <h4>Lavanda</h4>
+            <p>relajante y suave</p>
+          </div>
+
+          <div className="aroma-item">
+            <h4>Frutos del bosque</h4>
+            <p>fresco y afrutado</p>
+          </div>
+
+          <div className="aroma-item">
+            <h4>Vainilla</h4>
+            <p>cálida y clásica</p>
+          </div>
+
+          <div className="aroma-item soon">
+            <h4>Maracuyá</h4>
+            <p>exótica y refrescante</p>
+            <p>(próximamente)</p>
+          </div>
+        </div>
       </div>
     </section>
   );
