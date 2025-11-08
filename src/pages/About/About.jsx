@@ -9,7 +9,7 @@ const About = () => {
         <img
           className="candle-le-image"
           src={CandleLeImage}
-          alt="Candle Image"
+          alt="Candle Logo"
         />
         <div className="about-content">
           <h1 className="about-title">
