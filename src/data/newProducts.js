@@ -2,7 +2,7 @@ import blancoEsmerilado from "../assets/new-products-images/blanco-esmerilado.jp
 import negroMate from "../assets/new-products-images/negro-mate.jpg";
 import metalico from "../assets/new-products-images/metalico.jpg";
 
-export default [
+const newProducts = [
   {
     id: 1,
     name: "Vela en bote (blanco esmerilado)",
@@ -25,3 +25,5 @@ export default [
     image: metalico,
   },
 ];
+
+export default newProducts;
