@@ -16,12 +16,12 @@ const Origen = () => {
     setIsModalOpen(false);
   };
 
-  const handleWhatsAppClick = (product) => {
-    const phone = "+34695298247";
-    const message = `Hola, estoy interesado en el producto: ${product.name}.`;
-    const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-    window.open(url, "_blank");
-  };
+  // const handleWhatsAppClick = (product) => {
+  //   const phone = "+34695298247";
+  //   const message = `Hola, estoy interesado en el producto: ${product.name}.`;
+  //   const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+  //   window.open(url, "_blank");
+  // };
   return (
     <section id="origen-section">
       <h1 className="products-title">Origen “La esencia del inicio”</h1>

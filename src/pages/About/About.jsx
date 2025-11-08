@@ -1,5 +1,4 @@
 import React from "react";
-import HeaderComponent from "../../components/HeaderComponent/HeaderComponent";
 import CandleLeImage from "../../assets/img/candle-le-image.png";
 import "./About.css";
 

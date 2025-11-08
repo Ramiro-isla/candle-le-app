@@ -42,12 +42,12 @@ const Products = () => {
     autoplaySpeed: 3000,
     arrows: false,
   };
-  const handleWhatsAppClick = (product) => {
-    const phone = "+34695298247";
-    const message = `Hola, estoy interesado en el producto: ${product.name}.`;
-    const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-    window.open(url, "_blank");
-  };
+  // const handleWhatsAppClick = (product) => {
+  //   const phone = "+34695298247";
+  //   const message = `Hola, estoy interesado en el producto: ${product.name}.`;
+  //   const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+  //   window.open(url, "_blank");
+  // };
   return (
     <section id="products-section">
       <h1 className="products-title">Nuestros Productos</h1>
