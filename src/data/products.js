@@ -34,6 +34,8 @@ import arbolLazo from "../assets/products-images/arbol-lazo.jpg";
 import florLoto from "../assets/products-images/flor-de-loto.jpg";
 import pensadores from "../assets/products-images/pensadores.jpg";
 import corazon from "../assets/products-images/corazon.jpg";
+import bolaCoposDeNieve from "../assets/products-images/bola-copos-de-nieve.JPG";
+import petaloSilvestre from "../assets/products-images/petalo-silvestre.JPG";
 
 const products = [
   {
@@ -283,6 +285,20 @@ const products = [
     name: "Corazón",
     price: "3€",
     image: corazon,
+  },
+  {
+    id: 37,
+    name: "Bola copos de nieve",
+    dimensions: "6,5 cm x 5,8 cm",
+    price: "4€",
+    image: bolaCoposDeNieve,
+  },
+  {
+    id: 38,
+    name: "Pétalo Silvestre",
+    dimensions: " 3 cm x 5 cm x 8 cm",
+    price: "2€",
+    image: petaloSilvestre,
   },
 ];
 
