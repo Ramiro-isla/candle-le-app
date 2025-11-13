@@ -118,9 +118,24 @@ const HeaderComponent = () => {
                 spy={true}
                 offset={-100}
                 className="header-link"
+                activeClass="active-link"
                 onClick={toggleMenu}
               >
                 Nuestras Velas
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="origen-section"
+                smooth={true}
+                duration={500}
+                spy={true}
+                offset={-100}
+                className="header-link"
+                activeClass="active-link"
+                onClick={toggleMenu}
+              >
+                Origen
               </Link>
             </li>
             <li>
@@ -131,6 +146,7 @@ const HeaderComponent = () => {
                 spy={true}
                 offset={-100}
                 className="header-link"
+                activeClass="active-link"
                 onClick={toggleMenu}
               >
                 Productos
@@ -144,6 +160,7 @@ const HeaderComponent = () => {
                 spy={true}
                 offset={-100}
                 className="header-link"
+                activeClass="active-link"
                 onClick={toggleMenu}
               >
                 Contacto

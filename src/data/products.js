@@ -241,14 +241,14 @@ const products = [
   },
   {
     id: 30,
-    name: "casa navidad árbol",
+    name: "Casa navidad árbol",
     dimensions: "8 cm x 5,5 cm",
     price: "3€",
     image: casaNavidadArbol,
   },
   {
     id: 31,
-    name: "casa navideña bastones",
+    name: "Casa navideña bastones",
     dimensions: "8 cm x 5,5 cm",
     price: "3€",
     image: casaNavideñaBastones,
