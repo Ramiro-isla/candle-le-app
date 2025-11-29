@@ -104,10 +104,9 @@ const Origen = () => {
             <p>cálida y clásica</p>
           </div>
 
-          <div className="aroma-item soon">
+          <div className="aroma-item">
             <h4>Maracuyá</h4>
             <p>exótica y refrescante</p>
-            <p>(próximamente)</p>
           </div>
         </div>
       </div>
